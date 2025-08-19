@@ -1,0 +1,67 @@
+.contacto-container {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding-top: 80px; /* Espacio para el navbar */
+    background-color: rgba(0, 0, 0, 0.7);
+  }
+  
+  .contacto-content {
+    text-align: center;
+    padding: 3rem;
+    background-color: rgba(0, 0, 0, 0.5);
+    backdrop-filter: blur(10px);
+    border-radius: 10px;
+    color: white;
+    max-width: 600px;
+    width: 90%;
+  }
+  
+  h1 {
+    font-size: 2.5rem;
+    margin-bottom: 2rem;
+    letter-spacing: 0.2em;
+  }
+  
+  .social-links {
+    margin: 2rem 0;
+  }
+  
+  .instagram-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 1rem;
+    padding: 1rem 2rem;
+    background-color: rgba(255, 255, 255, 0.1);
+    border-radius: 50px;
+    color: white;
+    text-decoration: none;
+    transition: all 0.3s ease;
+    font-size: 1.2rem;
+  }
+  
+  .instagram-link:hover {
+    background-color: #E1306C;
+    transform: translateY(-2px);
+  }
+  
+  .instagram-link i {
+    font-size: 1.5rem;
+  }
+  
+  .contacto-info {
+    margin-top: 2rem;
+    opacity: 0.8;
+    line-height: 1.6;
+  }
+  
+  @media (max-width: 768px) {
+    .contacto-content {
+      padding: 2rem;
+    }
+  
+    h1 {
+      font-size: 2rem;
+    }
+  }
